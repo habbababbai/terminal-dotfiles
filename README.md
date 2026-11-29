@@ -13,6 +13,12 @@ and Ubuntu with [chezmoi](https://www.chezmoi.io/).
 | History | [atuin](https://atuin.sh) on <kbd>Ctrl</kbd>+<kbd>R</kbd> |
 | CLI | fzf (fd + bat preview), zoxide, eza, bat, ripgrep, lazygit, micro, mise |
 
+## Screenshot
+
+![Ghostty running Fastfetch with an Ubuntu logo and terminal software details](docs/screenshots/fastfetch.png)
+
+The preview shows software and theme details from a demo session. Host and user information are omitted.
+
 ## Install
 
 **Fresh machine** (macOS or Ubuntu):
