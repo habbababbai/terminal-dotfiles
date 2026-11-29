@@ -16,6 +16,13 @@ window-save-state = always
 {{- else if eq .chezmoi.os "linux" }}
 background-opacity = 0.95
 
+window-theme = ghostty
+window-titlebar-background = #101216
+window-titlebar-foreground = #c9d1d9
+gtk-titlebar-style = tabs
+gtk-wide-tabs = false
+gtk-toolbar-style = raised-border
+
 # background-blur is honored on macOS and KDE Plasma (KWin's blur effect, enabled
 # system-wide), but not on stock GNOME. Uncomment on KDE:
 # background-blur = true
