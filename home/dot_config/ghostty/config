@@ -15,7 +15,7 @@ custom-shader = shaders/unfocused-dim.glsl
 cursor-style = bar
 cursor-style-blink = true
 font-family = FiraCode Nerd Font Mono
-font-size = 14
+font-size = 12
 keybind = ctrl+grave_accent=toggle_quick_terminal
 notify-on-command-finish = unfocused
 palette-harmonious = true
