@@ -15,9 +15,9 @@ and Ubuntu with [chezmoi](https://www.chezmoi.io/).
 
 ## Screenshot
 
-![Ghostty running Fastfetch with an Ubuntu logo and terminal software details](docs/screenshots/fastfetch.png)
+![Ghostty on Ubuntu with GitHub Dark tabs, the Ubuntu logo, and sample Git commands](docs/screenshots/fastfetch.png)
 
-The preview shows software and theme details from a demo session. Host and user information are omitted.
+This Ubuntu demo shows the Linux tab styling alongside the shared GitHub Dark terminal palette. The macOS setup uses Ghostty's native title bar.
 
 ## Install
 
