@@ -1,0 +1,58 @@
+// Colors follow Ghostty's GitHub-Dark theme (~/.config/ghostty/themes/GitHub-Dark).
+{
+  "logo": {
+{{- if eq (lower (env "XDG_CURRENT_DESKTOP")) "hyprland" }}
+    "type": "file",
+    "source": "~/.config/fastfetch/hyprland.txt",
+    "padding": { "top": 4, "left": 2, "right": 4 },
+{{- end }}
+    "color": {
+      "1": "#6ca4f8",  // blue: prompt, tab underline
+      "2": "#a5d6ff"   // light blue
+    }
+  },
+  "display": {
+    "separator": ": ",
+    "color": {
+      "keys": "#6ca4f8",
+      "title": "#6ca4f8",
+      "output": "#c9d1d9",
+      "separator": "#8b949e"
+    },
+    "percent": {
+      "color": { "green": "#56d364", "yellow": "#e3b341", "red": "#f78166" }
+    },
+    "bar": { "char": { "elapsed": "■", "total": "-" } }
+  },
+  "modules": [
+    { "type": "title", "color": { "user": "#6ca4f8", "at": "#8b949e", "host": "#c9d1d9" } },
+    { "type": "separator", "string": "─" },
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "display",
+    "de",
+    "wm",
+    "wmtheme",
+    "theme",
+    "icons",
+    "font",
+    "cursor",
+    "terminal",
+    "terminalfont",
+    "cpu",
+    "gpu",
+    "memory",
+    "swap",
+    "disk",
+    "localip",
+    "battery",
+    "poweradapter",
+    "locale",
+    "break",
+    { "type": "colors", "symbol": "circle", "paddingLeft": 0 }
+  ]
+}
